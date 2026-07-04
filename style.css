@@ -1,0 +1,363 @@
+html{
+   scroll-behavior: smooth;
+}
+* {
+    margin: 0;
+    padding: 0;
+}
+
+nav {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 80px;
+    background-color: rgb(31, 31, 33);
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+nav ul li {
+    list-style: none;
+    margin: 0 23px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+}
+
+nav ul li a:hover {
+    color: blueviolet;
+}
+
+.left {
+    font-size: 1.5rem;
+}
+
+.firstSection {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 60px;
+    padding: 60px 8%;
+    flex-wrap: wrap;
+}
+
+.firstSection>div {
+    flex: 1;
+    min-width: 300px;
+}
+
+.leftSection {
+    font-size: 2.5rem;
+    margin: 23px 0;
+    line-height: 1.4;
+    padding-left: 60px;
+}
+
+.leftSection .btn {
+    padding: 12px 24px;
+    background: #000121;
+    color: white;
+    border: 2px solid white;
+    border-radius: 10px;
+    cursor: pointer;
+    margin: 10px;
+    transition: 0.3s;
+}
+
+.leftSection .btn:hover {
+    background: white;
+    color: #000121;
+}
+
+.rightSection img {
+    width: 100%;
+    max-width: 450px;
+    height: auto;
+    display: block;
+    margin: auto;
+}
+
+main hr {
+    border: 0;
+    background: rgb(31, 31, 33);
+    height: 1.5px;
+    margin: 40px 84px;
+}
+
+body {
+    background-color: rgb(8, 8, 8);
+    color: white;
+    font-family: 'Poppins', sans-serif;
+}
+
+#element {
+    color: blueviolet;
+}
+
+#about,
+#journey,
+#skills,
+#projects,
+#contact{
+    max-width: 1100px;
+    margin: auto;
+    padding: 40px 20px;
+}
+
+#about h1,
+#journey h1,
+#skills h1,
+#projects h1,
+#contact h1 {
+    font-size: 1.5rem;
+    color: blueviolet;
+}
+#about p,
+#journey ul li{
+    color: white;
+    font-size: 1rem;
+}
+
+.work-experience {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.experience-items {
+    flex: 1 1 300px;
+    margin-bottom: 25px;
+    padding: 20px;
+    border: 1px solid rgb(70,70,70);
+    border-radius: 10px;
+    background: rgb(20,20,20);
+}
+
+.experience-items h3 {
+    color: #A78BFA;
+    font-size: 1.2rem;
+    margin-bottom: 5px;
+}
+
+.experience-items p {
+    color: lightgray;
+    line-height: 1.6;
+}
+
+.experience-items ul {
+    margin-left: 20px;
+    color: lightgray;
+    line-height: 1.8;
+}
+.project-item{
+    margin-bottom:60px;
+}
+
+.project-title{
+    display:flex;
+    align-items:center;
+    gap:20px;
+}
+
+.project-icon{
+    width: 65px;
+    height:65px;
+    object-fit: contain;
+}
+
+.project-title h3{
+    color:#b56dff;
+    font-size:2rem;
+    font-weight:700;
+    margin: 0;
+}
+
+.project-desc{
+    margin-left:85px;      /* aligns with heading */
+    margin-top:18px;
+}
+
+.project-desc p{
+    color: white;
+    line-height: 1.8;
+    font-size: 1.1rem;
+}
+
+.tech-stack{
+    margin-left:85px;
+    margin-top:20px;
+}
+
+.tech-stack h4{
+    color:plum;
+    font-size:1.2rem;
+    margin-bottom:15px;
+}
+
+.tech-tags{
+    display:flex;
+    flex-wrap:wrap;
+    gap:12px;
+}
+
+.tech-tags span{
+    background:#1b1b1b;
+    border:1px solid #8b5cf6;
+    color:#fff;
+    padding:8px 18px;
+    border-radius:25px;
+    transition: .3s;
+}
+
+.tech-tags span:hover{
+    background: #8b5cf6;
+    transform: translateY(-3px);
+}
+
+.footer {
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    background: rgb(31, 31, 33);
+    color: white;
+    padding: 40px 20px;
+}
+
+.footer-first,
+.footer-second,
+.footer-third {
+    flex: 1;
+    min-width: 220px;
+    margin-bottom: 20px;
+}
+
+.footer h3,
+.footer h4 {
+    color: blueviolet;
+    margin-bottom: 15px;
+}
+
+.footer ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer ul li {
+    margin: 8px 0;
+}
+
+.footer ul li a {
+    text-decoration: none;
+    color: white;
+}
+
+.footer ul li a:hover {
+    color: blueviolet;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding: 15px;
+    background-color: black;
+    color: gray;
+    font-size: 14px;
+}
+
+/* ================= TABLET ================= */
+
+@media screen and (max-width:992px){
+
+    nav{
+        flex-direction:column;
+        height:auto;
+        padding:20px;
+    }
+
+    nav ul{
+        margin-top:15px;
+    }
+
+    .firstSection{
+        flex-direction:column-reverse;
+        text-align:center;
+    }
+
+    .leftSection{
+        font-size:2rem;
+    }
+
+    .rightSection img{
+        max-width:350px;
+    }
+
+    .footer{
+        text-align:center;
+    }
+
+}
+
+
+/* ================= MOBILE ================= */
+
+@media screen and (max-width:768px){
+
+    .left{
+        font-size:1.3rem;
+    }
+
+    nav ul{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    .leftSection{
+        font-size:1.8rem;
+    }
+
+    .buttons{
+        display:flex;
+        flex-direction:column;
+        align-items:center;
+    }
+
+    .leftSection .btn{
+        width:220px;
+    }
+
+    .work-experience{
+        flex-direction:column;
+    }
+
+}
+
+
+/* ================= SMALL MOBILE ================= */
+
+@media screen and (max-width:480px){
+
+    .leftSection{
+        font-size:1.5rem;
+    }
+
+    .secondsection h1{
+        font-size:1.3rem;
+    }
+
+    .leftSection .btn{
+        width:180px;
+    }
+
+    main hr{
+        margin:30px 20px;
+    }
+
+}
