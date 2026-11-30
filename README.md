@@ -1,34 +1,15 @@
-## Overview
---This portfolio website reflects my journey as a Computer Science undergraduate and aspiring software developer. It highlights my technical expertise, development projects, certifications, and accomplishments while providing visitors with an easy way to connect with me.
---The website is built using modern web development technologies with a focus on responsiveness, accessibility, and an engaging user experience.
+# Rishika Chaudhary – Portfolio
 
-## Features
---Responsive and modern landing page
---About Me section
---Technical Skills showcase
---Projects section with descriptions and technology stack
---Certifications & Achievements
---Education details
---Contact section with social media links
---Clean and attractive user interface
---Mobile-friendly responsive design
---Smooth scrolling and interactive animations
+## Run locally
+Open `index.html` in a browser. For a local server, use VS Code Live Server.
 
-## Tech Stack
+## Deploy
+Upload the contents of this folder to your GitHub repository and enable GitHub Pages from Settings → Pages.
 
-### Frontend
---HTML5
---CSS3
---JavaScript (ES6)
+## Update before publishing
+- Confirm project repository URLs and add them to project pages.
+- Add certificate scans or verification links if you want them public.
+- Check the resume PDF and contact details before publishing.
+- Replace or add project screenshots in `assets/` as available.
 
-### Design
---Responsive Web Design
---Flexbox
---CSS Grid
---CSS Animations
---Google Fonts
-
-### Development Tools
---Visual Studio Code
---Git
---GitHub
+Built with HTML, CSS and JavaScript.
